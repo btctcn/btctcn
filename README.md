@@ -14,6 +14,7 @@ Currently exploring Swift Concurrency in depth, Kotlin Multiplatform, and Compos
 
 - **[SQLumen](https://github.com/btctcn/SQLumen)** — Native macOS database client for SQLite, PostgreSQL, MySQL and DuckDB. Swift 6, SwiftUI, C interop, StoreKit 2.
 - **[storyviewer-android](https://github.com/btctcn/storyviewer-android)** — Full-screen story viewer for Android (Instagram-style). Both Compose and View support.
+- **[storyviewer-ios](https://github.com/btctcn/storyviewer-ios)** — Full-screen story viewer for iOS (Instagram-style), 1:1 counterpart of storyviewer-android. Both UIKit and SwiftUI support.
 - **[UniversalScanner](https://github.com/btctcn/UniversalScanner)** — iOS barcode and QR code scanner built with AVFoundation.
 
 ---
