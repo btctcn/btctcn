@@ -2,7 +2,7 @@
 
 I'm Andrey — Senior Mobile Engineer with 19 years in software. I build native iOS and Android apps and go deep when the product needs it: VPN tunneling, packet-level networking, OS extensions, device compliance.
 
-Most of the last eight years went into [Venn's Blue Border](https://vennsecurity.com) — a secure workspace trusted by 700+ companies in financial services, legal, and telehealth (HIPAA / PCI / SOC 2). My parts: WireGuard data plane over NetworkExtension, credential AutoFill, file-sync extensions, device posture checks, and two Xamarin → native migrations.
+Most of the last eight years went into [Venn's Blue Border](https://venn.com) — a secure workspace trusted by 700+ companies in financial services, legal, and telehealth (HIPAA / PCI / SOC 2). My parts: WireGuard data plane over NetworkExtension, credential AutoFill, file-sync extensions, device posture checks, and two Xamarin → native migrations.
 
 Today I own both mobile clients for a luxury fashion retailer — iOS and Android, solo. Full commerce flow, tens of thousands of SKUs. 99.95% crash-free users on iOS over the last 90 days.
 
